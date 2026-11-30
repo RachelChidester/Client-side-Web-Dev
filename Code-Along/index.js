@@ -1,3 +1,5 @@
+
+
 const qaItems = [
     {
         question: "How do I track my package?",
@@ -12,7 +14,7 @@ const qaItems = [
         answer: "Yes, you can change your delivery address as long as the package has not been dispatched. Please contact our customer service team as soon as possible to make any changes.",
     }
      {
-        question: "Are there aby items that cannot be shipped?",
+        question: "Are there any items that cannot be shipped?",
         answer: "Yes, there are certain restrictions on items that can be shipped due to safety and legal reasons. Please refer to our shipping policy or contact us for more information on prohibited items.",
     }
 ];
@@ -35,7 +37,7 @@ qaItems.forEach(qaItem => {
     answerDiv.classList.add("accordion-answer");
     answerDiv.textContent = answerText;
 
-    questionDiv.appendChils(answerDiv);
-    accorionDiv.appendChild(questionDiv);
+    questionDiv.appendChild(answerDiv);
+    accordionDiv.appendChild(questionDiv);
 
 })
