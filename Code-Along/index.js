@@ -26,9 +26,6 @@ qaItems.forEach(qaItem => {
     const questionText = qaItem.question
     const answerText = qaItem.answer
 
-    // This is a fancier, shorter way to do the same thing. I left it in becasue I understood it, but the video said to leave it as was originally showed.
-    // const { questionText: question, answerText: answer } = qaItem
-
     const questionDiv = document.createElement("div");
     questionDiv.classList.add("accordion-question");
     questionDiv.textContent = questionText;
