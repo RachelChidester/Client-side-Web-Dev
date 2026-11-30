@@ -38,3 +38,4 @@ qaItems.forEach(qaItem => {
     accordionDiv.appendChild(questionDiv);
 
 })
+console.log("Hello");
