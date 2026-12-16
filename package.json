@@ -4,9 +4,7 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
-		"dev": "vite Code-Along",
-		"build": "vite build Code-Along",
-		"preview": "vite preview Code-Along"
+		"dev": "vite"
 	},
 	"repository": {
 		"type": "git",
