@@ -4,7 +4,9 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"dev": "vite Code-Along",
+		"build": "vite build Code-Along",
+		"preview": "vite preview Code-Along"
 	},
 	"repository": {
 		"type": "git",
@@ -13,7 +15,7 @@
 	"keywords": [],
 	"author": "",
 	"license": "ISC",
-	"type": "commonjs",
+	"type": "module",
 	"bugs": {
 		"url": "https://github.com/RachelChidester/Client-side-Web-Dev/issues"
 	},
